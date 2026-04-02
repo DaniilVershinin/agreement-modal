@@ -1,0 +1,62 @@
+.root {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #f0f4ff 0%, #e8f0fe 50%, #f5f0ff 100%);
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  padding: 24px;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06), 0 8px 32px rgba(0, 0, 0, 0.08);
+  padding: 40px 48px;
+  max-width: 520px;
+  width: 100%;
+  text-align: center;
+}
+
+.heading {
+  margin: 0 0 16px;
+  font-family: 'Georgia', serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #0f1117;
+  letter-spacing: -0.02em;
+}
+
+.description {
+  margin: 0 0 32px;
+  font-size: 0.9375rem;
+  line-height: 1.65;
+  color: #5a6070;
+}
+
+.actionButton {
+  background: #0f1117;
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  padding: 12px 28px;
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s, transform 0.1s, box-shadow 0.15s;
+}
+
+.actionButton:hover {
+  background: #1e2230;
+  box-shadow: 0 6px 20px rgba(15, 17, 23, 0.25);
+}
+
+.actionButton:active {
+  transform: scale(0.97);
+}
+
+.actionButton:focus-visible {
+  outline: 2px solid #3b6eff;
+  outline-offset: 3px;
+}
